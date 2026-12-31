@@ -1,7 +1,14 @@
 # Archive
+Fixed By Elysium (a bit of claude has been used. the only things i used claude is on Mag Stack, Third Person and the gun mods.)
+
+# MAG STACK PROBABLY CAN DO INVALIDS!
+
 A public repository for every previous version of the Project: Evolution series of script hubs
 
 You are, of course, free to use this however you like. However, if you skid it, chances are I don't like you :)
+
+only fixed the V3 probably (or not) i will fix the v2 or v1..
+# EXPLOITS HAVE BEEN REMOVED DUE GAME PATCH
 
 # V1
 This was my first attempt at a 'proper' hub, it's written like shit cause I was really shit back then.
